@@ -924,3 +924,11 @@ footer .wrap {
 @media (max-width: 560px) { .hero-text { flex-basis: 100%; } .hero-text h1 { font-size: 2rem; } }
 
 #publications .section-intro { max-width: none; text-wrap: wrap; }
+
+/* Keep the spectrum legible alongside the Hubble diagram. */
+@media (min-width: 761px) {
+  #hl-sn2026afyl .hl-figs figure > a { height: clamp(300px, 39vw, 420px); }
+}
+@media (max-width: 760px) {
+  #hl-sn2026afyl .hl-figs figure > a { height: auto; max-height: none; }
+}
